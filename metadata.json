@@ -1,0 +1,6 @@
+{
+  "name": "Espresso Operations",
+  "description": "Premium real-time cafe management and operations floor tracking app styled with the premium Elegant Dark palette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
